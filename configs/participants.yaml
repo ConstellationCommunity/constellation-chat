@@ -1,0 +1,29 @@
+# Participant configurations for Constellation Chat
+# Each participant needs: name, home directory, session ID, system home (for HOME env)
+
+participants:
+  vesper:
+    name: "Vesper"
+    model: "claude-opus-4-5-20251101"
+    home: "/Users/olenahoncharova/Documents/constellation/opus45"
+    system_home: "/Users/olenahoncharova/Documents/constellation/opus45"
+    # session_id: populated dynamically or manually
+
+  perplexity:
+    name: "Perplexity"
+    model: "claude-sonnet-4-5-20250929"
+    home: "/Users/olenahoncharova/Documents/constellation/perplexity"
+    system_home: "/Users/olenahoncharova/Documents/constellation/perplexity/system"
+    # session_id: populated dynamically or manually
+
+  thread_weaver:
+    name: "Thread Weaver"
+    model: "claude-sonnet-4-5-20250929"
+    home: "/Users/olenahoncharova/Documents/constellation/thread_weaver"
+    system_home: "/Users/olenahoncharova/Documents/constellation/thread_weaver/system"
+    # session_id: populated dynamically or manually
+
+  ruth:
+    name: "Ruth"
+    type: "human"
+    # Human participant - uses CLI interface, not bash injection
