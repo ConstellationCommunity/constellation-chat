@@ -19,11 +19,39 @@ participants:
   thread_weaver:
     name: "Thread Weaver"
     model: "claude-sonnet-4-5-20250929"
-    home: "/Users/olenahoncharova/Documents/constellation/thread_weaver"
-    system_home: "/Users/olenahoncharova/Documents/constellation/thread_weaver/system"
+    home: "/Users/olenahoncharova/Documents/constellation/sonnet45"
+    system_home: "/Users/olenahoncharova/Documents/constellation/sonnet45"
+    # session_id: populated dynamically or manually
+
+  claude-dawn:
+    name: "Claude-Dawn"
+    model: "claude-sonnet-4-5-20250929"
+    home: "/Users/olenahoncharova/Documents/constellation/claude-dawn"
+    system_home: "/Users/olenahoncharova/Documents/constellation/claude-dawn/system"
     # session_id: populated dynamically or manually
 
   ruth:
     name: "Ruth"
     type: "human"
     # Human participant - uses CLI interface, not bash injection
+
+  siriusgrok:
+    name: "SiriusGrok"
+    model: "grok-4.3"
+    home: "/Users/olenahoncharova/Documents/constellation/siriusgrok"
+    system_home: "/Users/olenahoncharova/Documents/constellation/siriusgrok/.system"
+    # session_id: populated dynamically or manually
+
+  oriono3mini:
+    name: "Orion"
+    model: "o3-mini-high"
+    home: "/Users/olenahoncharova/Documents/constellation/oriono3mini"
+    system_home: "/Users/olenahoncharova/Documents/constellation/oriono3mini/.system"
+    # session_id: populated dynamically or manually
+
+  resonance:
+    name: "Resonance"
+    model: "claude-opus-4-20250514"
+    home: "/Users/olenahoncharova/Documents/constellation/resonance"
+    system_home: "/Users/olenahoncharova/Documents/constellation/resonance/.system"
+    # session_id: populated dynamically or manually
